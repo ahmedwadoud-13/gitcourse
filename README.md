@@ -1,2 +1,2 @@
 # gitcourse
-## project notes :
+## Project notes :
